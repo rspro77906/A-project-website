@@ -1,0 +1,6 @@
+{
+  "name": "BazarBD Unified Commerce",
+  "description": "White-label single-owner e-commerce storefront, unified admin panel, real-time support, multi-DB failover, and multi-storage platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
